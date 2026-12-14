@@ -7,9 +7,9 @@ Software for transformer and shunt reactor inrush current calculation.
 
 ### 📦 Download
 
-➡️ [Download Installer (v1.3.0.0)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.3.0.0/TIC.Setup.1.3.0.0.exe)
+➡️ [Download Installer (v1.4.0.0)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.4.0.0/TIC.Setup.1.4.0.0.exe)
 
-Run **TIC Setup 1.3.0.0.exe** and follow the wizard (English, Spanish or Portuguese). It installs over a previous version; if TIC 1.0 is installed, the installer removes it first. Your files in C:\TIC are kept.
+Run **TIC Setup 1.4.0.0.exe** and follow the wizard (English, Spanish or Portuguese). It installs over a previous version; if TIC 1.0 is installed, the installer removes it first. Your files in C:\TIC are kept.
 
 ⚠️ The installer is not digitally signed. When you download it, your browser may warn that the file is not commonly downloaded: choose **Keep**. When you run it, Windows may show **"Windows protected your PC"**: click **More info** and then **Run anyway**.
 
@@ -20,7 +20,15 @@ Run **TIC Setup 1.3.0.0.exe** and follow the wizard (English, Spanish or Portugu
 ### 📖 User manual
 The user manual (English, Spanish and Portuguese) is installed with TIC and opens from **Help > User Manual**.
 
-### 🆕 What's new in 1.3.0.0
+### 🆕 What's new in 1.4.0.0
+- New **Help > Scaling** screen, to choose how the screens fit the monitor: **Automatic** (as before: they adapt to the resolution and the Windows scaling), **Manual** (your own X and Y factors, the same on every monitor) or **No Scaling** (only the Windows scaling).
+- Messages and warnings follow the theme, with the buttons in the language of TIC.
+- **User Manual**, **Log Files** and **About** are also at the right of the menu bar, as icon-only buttons.
+- The look (**Classic** or **Fluent**) is applied the next time TIC is opened: changing it with TIC open left the text blurry. The mode (Light, Dark or Same as Windows) still changes at once.
+- Fix: the missing-data warning showed "({0})" instead of the unit of the air inductance.
+- User manual updated.
+
+### What's new in 1.3.0.0
 - Dark mode: a new **Theme** menu to choose the look, **Classic** or **Fluent** (the Windows 11 style), and the mode, **Light**, **Dark** or **Same as Windows** (it follows the light or dark mode of Windows). TIC remembers the choice. The charts and the notes follow the theme; the Excel report is always light.
 - Disabled menu items show their icon in gray.
 - **About TIC** lists the third-party components (Fluent UI System Icons and OxyPlot) with their MIT licenses.
@@ -53,7 +61,7 @@ Developed by **Federico Portillo**
 
 ### 📄 License Agreement
 By downloading or installing this software, you agree to the  
-[End User License Agreement (EULA)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.3.0.0/TIC_EULA.rtf).
+[End User License Agreement (EULA)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.4.0.0/TIC_EULA.rtf).
 
 **Main points:**
 - ✅ Free for personal and educational use  
