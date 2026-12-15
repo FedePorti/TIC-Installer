@@ -7,9 +7,9 @@ Software for transformer and shunt reactor inrush current calculation.
 
 ### 📦 Download
 
-➡️ [Download Installer (v1.4.0.0)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.4.0.0/TIC.Setup.1.4.0.0.exe)
+➡️ [Download Installer (v1.4.1.0)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.4.1.0/TIC.Setup.1.4.1.0.exe)
 
-Run **TIC Setup 1.4.0.0.exe** and follow the wizard (English, Spanish or Portuguese). It installs over a previous version; if TIC 1.0 is installed, the installer removes it first. Your files in C:\TIC are kept.
+Run **TIC Setup 1.4.1.0.exe** and follow the wizard (English, Spanish or Portuguese). It installs over a previous version; if TIC 1.0 is installed, the installer removes it first. Your files in C:\TIC are kept.
 
 ⚠️ The installer is not digitally signed. When you download it, your browser may warn that the file is not commonly downloaded: choose **Keep**. When you run it, Windows may show **"Windows protected your PC"**: click **More info** and then **Run anyway**.
 
@@ -20,7 +20,11 @@ Run **TIC Setup 1.4.0.0.exe** and follow the wizard (English, Spanish or Portugu
 ### 📖 User manual
 The user manual (English, Spanish and Portuguese) is installed with TIC and opens from **Help > User Manual**.
 
-### 🆕 What's new in 1.4.0.0
+### 🆕 What's new in 1.4.1.0
+- Fix: a comma typed or pasted in a number box is changed to a point. Before, "0,8" was read as 8, so in a box with an upper limit (such as the Residual Induction Factor, from 0.01 to 1) a correct value was marked in red.
+- User manual updated.
+
+### What's new in 1.4.0.0
 - New **Help > Scaling** screen, to choose how the screens fit the monitor: **Automatic** (as before: they adapt to the resolution and the Windows scaling), **Manual** (your own X and Y factors, the same on every monitor) or **No Scaling** (only the Windows scaling).
 - Messages and warnings follow the theme, with the buttons in the language of TIC.
 - **User Manual**, **Log Files** and **About** are also at the right of the menu bar, as icon-only buttons.
@@ -61,7 +65,7 @@ Developed by **Federico Portillo**
 
 ### 📄 License Agreement
 By downloading or installing this software, you agree to the  
-[End User License Agreement (EULA)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.4.0.0/TIC_EULA.rtf).
+[End User License Agreement (EULA)](https://github.com/FedePorti/TIC-Installer/releases/download/v1.4.1.0/TIC_EULA.rtf).
 
 **Main points:**
 - ✅ Free for personal and educational use  
